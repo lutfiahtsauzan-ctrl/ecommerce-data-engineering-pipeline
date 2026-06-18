@@ -1,0 +1,4 @@
+order_item_id,order_id,product_id,quantity,price
+1,1001,101,1,12000000
+2,1002,102,2,150000
+3,1003,103,1,300000

@@ -1,0 +1,4 @@
+customer_id,name,email,city,created_at
+1,Budi,budi@gmail.com,Jakarta,2024-01-01
+2,Ani,ani@gmail.com,Bandung,2024-01-02
+3,Rudi,rudi@gmail.com,Surabaya,2024-01-03
